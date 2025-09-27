@@ -1,0 +1,16 @@
+num1 = int(input("Which number do you want to add/subtract/multiply/divide first?: "))
+num2 = int(input("Which number do you want to add/subtract/multiply/divide secondly?: "))
+choice = input("Do you want to Add, Subtract, Multiply, or Divide these 2 numbers?: ")
+print("")
+
+if choice == "Add":
+    print(num1 + num2)
+elif choice == "Subtract":
+    print(num1 - num2)
+elif choice == "Multiply":
+    print(num1 * num2)
+elif choice == "Divide":
+    print(num1 / num2)
+else:
+    print("Please enter the correct syntax.")
+    
